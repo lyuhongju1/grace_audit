@@ -1,4 +1,4 @@
-# grace_audit_ac797074 (corrected version of grace_audit_adfa1a25, pipeline hash ac797074017d): "All Checks Passed" audit of the GRACE artifact corpus
+# grace_audit_ac797074 (pipeline hash ac797074017d), audit of the GRACE artifact corpus
 
 Everything needed to reproduce the audit, the figures, and the manuscript.
 The audited corpus itself (478 MB) is not included; step 1 fetches it.
@@ -102,7 +102,7 @@ The figure PDFs must sit beside the tex (copies included).
     cd audit_pipeline && cat common.py dataflow.py inject.py invariants.py mechsearch.py prefix_enum.py reexec.py run_audit.py | sha256sum
 should begin ac797074017d, matching the directory name. The original pipeline
 (grace_audit_adfa1a25, hash adfa1a251afd) stays in the repository unchanged and
-reproduces the numbers of the NeurIPS AISciK paper, including the withdrawn findings.
+reproduces the numbers of the manuscript in `paper/`.
 
 ## 8. Changes from the first bundle
 - Corpus root configurable (GRACE_CORPUS); import paths relative; the bundle
