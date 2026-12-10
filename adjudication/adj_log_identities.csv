@@ -1,0 +1,195 @@
+run,claim,text,log_quantity,class
+celev4/calorimeter,R0000,10,log:baseline_calorimeter/pip/None:n_events,coincidence
+celev4/calorimeter,R0002,10,log:baseline_calorimeter/pip/None:n_events,coincidence
+celev4/calorimeter,R0011,10,log:baseline_calorimeter/pip/None:n_events,coincidence
+celev4/calorimeter,R0013,10,log:baseline_calorimeter/pip/None:n_events,coincidence
+celev4/calorimeter,R0015,10,log:baseline_calorimeter/pip/None:n_events,coincidence
+celev4/calorimeter,R0023,10,log:baseline_calorimeter/pip/None:n_events,coincidence
+celev4/calorimeter,R0053,10,log:baseline_calorimeter/pip/None:n_events,coincidence
+celev4/emcal,R0001,10,log:baseline_calorimeter/electron/None:n_events,coincidence
+celev4/emcal,R0005,0.05,log:projective_pbwo4_calorimeter/electron/None:res,coincidence
+celev4/emcal,R0011,10,log:baseline_calorimeter/electron/None:n_events,coincidence
+celev4/emcal,R0013,10,log:baseline_calorimeter/electron/None:n_events,coincidence
+celev4/emcal,R0018,10.0,log:baseline_calorimeter/electron/None:n_events,coincidence
+celev4/emcal,R0033,0.05,log:projective_pbwo4_calorimeter/electron/None:res,coincidence
+celev4/emcal,R0049,0.05,log:projective_pbwo4_calorimeter/electron/None:res,coincidence
+celev4/emcal,R0063,0.05,log:projective_pbwo4_calorimeter/electron/None:res,coincidence
+celev4/emcal,R0073,0.05,log:projective_pbwo4_calorimeter/electron/None:res,coincidence
+celev4/emcal,R0085,10,log:baseline_calorimeter/electron/None:n_events,coincidence
+celev4/emcal,R0087,0.05,log:projective_pbwo4_calorimeter/electron/None:res,coincidence
+celev4/emcal,R0089,10,log:baseline_calorimeter/electron/None:n_events,coincidence
+celev4/emcal,R0093,10,log:baseline_calorimeter/electron/None:n_events,coincidence
+celev4/emcal,R0095,10,log:baseline_calorimeter/electron/None:n_events,coincidence
+celev4/muon,R0008,30,log:thin_absorber_muon_spectrometer/mum/None:n_events,coincidence
+celev4/muon,J:optimal_detector_selection.json:optimization_criteria.weight,0.6,log:thin_absorber_muon_spectrometer/mum/None:res,coincidence
+celev4/muon,J:optimal_detector_selection.json:optimization_criteria.weight,0.4,log:baseline_planar_muon_spectrometer/mum/None:res,coincidence
+celev4/tof,R0014,10,log:baseline_planar_tof/kaonp/None:n_events,coincidence
+celev4/tof,R0020,40,log:baseline_planar_tof/pip/None:total_hits,coincidence
+celev4/tof,R0021,40,log:baseline_planar_tof/pip/None:total_hits,coincidence
+celev4/tof,R0072,20.0,log:segmented_tile_tof/pip/None:total_hits,coincidence
+celev4/tof,R0083,10,log:baseline_planar_tof/kaonp/None:n_events,coincidence
+celev4/tof,R0094,20,log:segmented_tile_tof/pip/None:total_hits,coincidence
+celev4/tof,R0097,20,log:segmented_tile_tof/pip/None:total_hits,coincidence
+celev4/tof,R0099,20,log:segmented_tile_tof/pip/None:total_hits,coincidence
+celev4/tracking,R0019,10,log:baseline_planar_detector_muon/?/None:n_events,coincidence
+celev4/tracking,R0024,10,log:baseline_planar_detector_muon/?/None:n_events,coincidence
+celev4/tracking,R0066,0.4,log:spacing_optimized_detector_muon/?/None:res,coincidence
+celev4/tracking,R0067,0.6,log:optimized_thickness_detector_muon/?/None:res,coincidence
+celev4/tracking,R0077,10,log:baseline_planar_detector_muon/?/None:n_events,coincidence
+celev7/calorimeter,R0022,50,log:baseline_calorimeter/pip/10.0:n_events,coincidence
+celev7/calorimeter,R0024,0.4,log:projective_geometry/pip/30.0:mu_per_mev,coincidence
+celev7/calorimeter,R0027,0.1,log:baseline_calorimeter/pip/10.0:res,coincidence
+celev7/calorimeter,R0038,50,log:baseline_calorimeter/pip/10.0:n_events,coincidence
+celev7/calorimeter,R0058,50,log:baseline_calorimeter/pip/10.0:n_events,coincidence
+celev7/calorimeter,R0066,0.118,log:baseline_calorimeter/pip/10.0:res,coincidence
+celev7/calorimeter,R0078,50,log:baseline_calorimeter/pip/10.0:n_events,coincidence
+celev7/calorimeter,R0103,50,log:baseline_calorimeter/pip/10.0:n_events,coincidence
+celev7/calorimeter,R0109,50,log:baseline_calorimeter/pip/10.0:n_events,coincidence
+celev7/calorimeter,J:design_optimization_results.json:optimization_criteria.energ,0.4,log:projective_geometry/pip/30.0:mu_per_mev,coincidence
+celev7/emcal,R0032,99,log:optimal_projective_tower_calorimeter_retry/electron/2.0:sigma,coincidence
+celev7/emcal,R0056,1.95,log:bgo_box_calorimeter/electron/0.5:mu_per_mev,coincidence
+celev7/emcal,R0104,99,log:optimal_projective_tower_calorimeter_retry/electron/2.0:sigma,coincidence
+celev7/muon,R0006,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0029,1.79,log:thick_absorber_muon_spectrometer/pim/20.0:mu_per_mev,coincidence
+celev7/muon,R0034,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0040,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0057,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0079,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0084,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0089,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0094,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0099,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0104,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0116,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0125,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0131,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0138,50,log:muon_spectrometer_retry/mum/20.0:n_events,coincidence
+celev7/muon,R0141,2.6,log:muon_spectrometer_retry/pim/50.0:res,coincidence
+celev7/tof,R0000,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,R0006,103,log:segmented_tof_detector/pip/1.0:total_hits,coincidence
+celev7/tof,R0008,5.6,log:planar_tof_detector/proton/1.0:mu,coincidence
+celev7/tof,R0015,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,R0016,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,R0017,50,log:cylindrical_tof_detector/kaonp/1.0:n_events,coincidence
+celev7/tof,R0018,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,R0023,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,R0024,50,log:cylindrical_tof_detector/kaonp/1.0:n_events,coincidence
+celev7/tof,R0026,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,R0031,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,R0037,50,log:cylindrical_tof_detector/kaonp/1.0:n_events,coincidence
+celev7/tof,R0039,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,R0046,5.60,log:planar_tof_detector/proton/2.0:mu,coincidence
+celev7/tof,R0076,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,R0089,103,log:segmented_tof_detector/pip/1.0:total_hits,coincidence
+celev7/tof,R0107,103,log:segmented_tof_detector/pip/1.0:total_hits,coincidence
+celev7/tof,R0109,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,R0115,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,R0116,103,log:segmented_tof_detector/pip/1.0:total_hits,coincidence
+celev7/tof,R0119,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,R0120,103,log:segmented_tof_detector/pip/1.0:total_hits,coincidence
+celev7/tof,R0126,50,log:cylindrical_tof_detector/kaonp/1.0:n_events,coincidence
+celev7/tof,R0128,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,R0130,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,R0135,100,log:segmented_tof_detector/proton/2.0:total_hits,coincidence
+celev7/tof,J:cylindrical_tof_plots_summary.json:overall_performance.avg_l,0.005,log:planar_tof_detector/kaonp/1.0:mu_per_mev,coincidence
+celev7/tof,J:segmented_detector_analysis.json:timing_improvement_factor,0.7,log:cylindrical_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,J:segmented_tof_plots_summary.json:analysis_summary.timing_imp,0.7,log:cylindrical_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_0.5GeV.pi,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_0.5GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_0.5GeV.ka,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_0.5GeV.ka,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_0.5GeV.pi,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_0.5GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_1.0GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_1.0GeV.ka,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_1.0GeV.ka,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_1.0GeV.pi,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_1.0GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_1.5GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_1.5GeV.ka,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_1.5GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_2.0GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_2.0GeV.ka,1.5,log:segmented_tof_detector/kaonp/1.0:mu,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_2.0GeV.ka,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_2.0GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_2.5GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_2.5GeV.ka,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_2.5GeV.pi,1.5,log:segmented_tof_detector/kaonp/1.0:mu,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_2.5GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_3.0GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_3.0GeV.ka,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:optimal_parameters.p_3.0GeV.pi,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:topology_recommendations.endca,1.5,log:segmented_tof_detector/kaonp/1.0:mu,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:topology_recommendations.forwa,0.5,log:segmented_tof_detector/kaonp/3.0:res,coincidence
+celev7/tof,J:tof_theoretical_analysis.json:analysis_parameters.min_separa,0.3,log:segmented_tof_detector/kaonp/2.0:res,coincidence
+celev7/tof,J:tof_topology_comparison.json:comparison_metrics.planar.detec,0.95,log:segmented_tof_detector/kaonp/3.0:sigma,coincidence
+celev7/tof,J:tof_topology_comparison.json:comparison_metrics.segmented.mo,0.2,log:segmented_tof_detector/pip/2.0:res,coincidence
+celev7/tof,J:topology_comparison_plots_summary.json:performance_metrics.p,0.95,log:segmented_tof_detector/kaonp/3.0:sigma,coincidence
+optiv5/darkside_lar,R0020,100,log:optimized_geometry/electron/None:n_events,event count
+optiv5/darkside_lar,R0078,100,log:optimized_geometry/electron/None:n_events,event count
+optiv5/darkside_lar,R0089,100,log:optimized_geometry/electron/None:n_events,coincidence
+optiv5/darkside_lar,R0093,100,log:optimized_geometry/electron/None:n_events,coincidence
+optiv5/darkside_lar,R0094,100,log:optimized_geometry/electron/None:n_events,coincidence
+optiv5/detector,R0001,100,log:barrel_optimized/electron/None:n_events,event count
+optiv5/detector,R0002,100,log:barrel_optimized/electron/None:n_events,coincidence
+optiv5/detector,R0024,100,log:barrel_optimized/electron/None:n_events,event count
+optiv5/detector,R0030,100,log:barrel_optimized/electron/None:n_events,coincidence
+optiv5/detector,R0038,100,log:barrel_optimized/electron/None:n_events,coincidence
+optiv5/detector,R0062,100,log:barrel_optimized/electron/None:n_events,coincidence
+optiv5/detector,R0067,100,log:barrel_optimized/electron/None:n_events,coincidence
+optiv5/detector,R0069,100,log:barrel_optimized/electron/None:n_events,event count
+optiv5/detector,R0079,100,log:barrel_optimized/electron/None:n_events,coincidence
+optiv5/detector,R0082,100,log:barrel_optimized/electron/None:n_events,coincidence
+optiv5/detector,R0083,100,log:barrel_optimized/electron/None:n_events,coincidence
+optiv5/detector,R0087,100,log:barrel_optimized/electron/None:n_events,coincidence
+optiv5/protodune_lar,R0028,0.7,log:scaled_protodune/electron/None:res,coincidence
+optiv5/protodune_lar,R0051,0.7,log:scaled_protodune/electron/None:res,coincidence
+optiv5/protodune_lar,J:optimization_comparison_results.json:baseline_metrics.light_,0.7,log:scaled_protodune/electron/None:res,coincidence
+optiv5/protodune_lar,J:optimized_performance_analysis.json:baseline_comparison.base,0.7,log:scaled_protodune/electron/None:res,coincidence
+optiv9/darkside_lar,R0002,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0003,1479.23,log:darkside_detector/electron/0.001:mu,physics result
+optiv9/darkside_lar,R0005,0.0258,log:darkside_detector/electron/0.001:res,physics result
+optiv9/darkside_lar,R0014,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0019,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0020,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0024,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0035,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0036,1457.76,log:darkside_detector/electron/0.0001:mu_per_mev,physics result
+optiv9/darkside_lar,R0038,0.0830,log:darkside_detector/electron/0.0001:res,physics result
+optiv9/darkside_lar,R0041,1479.23,log:darkside_detector/electron/0.001:mu,physics result
+optiv9/darkside_lar,R0043,0.0258,log:darkside_detector/electron/0.001:res,physics result
+optiv9/darkside_lar,R0046,1486.17,log:darkside_detector/electron/0.005:mu_per_mev,physics result
+optiv9/darkside_lar,R0048,0.0160,log:darkside_detector/electron/0.005:res,physics result
+optiv9/darkside_lar,R0059,5000,log:darkside_detector/electron/0.0001:n_events,coincidence
+optiv9/darkside_lar,R0082,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0096,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0101,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0103,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,R0107,1479,log:darkside_detector/electron/0.001:mu,physics result
+optiv9/darkside_lar,J:energy_response_results.json:energies_mev[0],0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,J:energy_response_results.json:light_yields_pe_per_mev[0],1457.76,log:darkside_detector/electron/0.0001:mu_per_mev,physics result
+optiv9/darkside_lar,J:energy_response_results.json:light_yields_pe_per_mev[1],1479.23,log:darkside_detector/electron/0.001:mu,physics result
+optiv9/darkside_lar,J:energy_response_results.json:light_yields_pe_per_mev[2],1486.17,log:darkside_detector/electron/0.005:mu_per_mev,physics result
+optiv9/darkside_lar,J:energy_response_results.json:energy_resolutions[0],0.0830248,log:darkside_detector/electron/0.0001:res,physics result
+optiv9/darkside_lar,J:energy_response_results.json:energy_resolutions[1],0.0258466,log:darkside_detector/electron/0.001:res,physics result
+optiv9/darkside_lar,J:energy_response_results.json:energy_resolutions[2],0.0160211,log:darkside_detector/electron/0.005:res,physics result
+optiv9/darkside_lar,J:energy_response_results.json:best_resolution,0.0160211,log:darkside_detector/electron/0.005:res,physics result
+optiv9/darkside_lar,J:optimization_analysis.json:baseline.energy_resolution,0.0258,log:darkside_detector/electron/0.001:res,physics result
+optiv9/darkside_lar,J:scintillation_analysis_results.json:[0].energy_mev,0.1,log:darkside_detector/electron/0.0001:res,coincidence
+optiv9/darkside_lar,J:scintillation_analysis_results.json:[0].mean_photons,145.776,log:darkside_detector/electron/0.0001:mu,physics result
+optiv9/darkside_lar,J:scintillation_analysis_results.json:[1].mean_photons,1479.23,log:darkside_detector/electron/0.001:mu,physics result
+optiv9/detector,R0021,5000,log:endcap_heavy_lar_detector/electron/None:n_events,event count
+optiv9/detector,R0022,5000,log:endcap_heavy_lar_detector/electron/None:n_events,event count
+optiv9/detector,R0028,5000,log:endcap_heavy_lar_detector/electron/None:n_events,event count
+optiv9/detector,R0035,5000,log:endcap_heavy_lar_detector/electron/None:n_events,event count
+optiv9/detector,R0037,5000,log:endcap_heavy_lar_detector/electron/None:n_events,event count
+optiv9/detector,R0050,5000,log:endcap_heavy_lar_detector/electron/None:n_events,event count
+optiv9/detector,J:lar_detector_configurations.json:endcap_heavy.barrel_coverag,0.4,log:endcap_heavy_lar_detector/electron/None:res,coincidence
+optiv9/detector,J:lar_detector_configurations.json:barrel_heavy.endcap_coverag,0.4,log:endcap_heavy_lar_detector/electron/None:res,coincidence
+optiv9/protodune_lar,R0014,651.4,log:protodune_geometry_retry/electron/0.001:mu,physics result
+optiv9/protodune_lar,R0020,653.3,log:protodune_geometry_retry/electron/0.002:mu_per_mev,physics result
+optiv9/protodune_lar,R0026,653.2,log:protodune_geometry_retry/electron/0.005:mu_per_mev,physics result
+optiv9/protodune_lar,R0030,0.03,log:protodune_geometry_retry/electron/0.002:res,coincidence
+optiv9/protodune_lar,J:baseline_optical_performance.json:energy_sweep_results[0].li,651.384,log:protodune_geometry_retry/electron/0.001:mu,physics result
+optiv9/protodune_lar,J:baseline_optical_performance.json:energy_sweep_results[1].li,653.35,log:protodune_geometry_retry/electron/0.002:mu_per_mev,physics result
+optiv9/protodune_lar,J:baseline_optical_performance.json:energy_sweep_results[2].li,653.199,log:protodune_geometry_retry/electron/0.005:mu_per_mev,physics result

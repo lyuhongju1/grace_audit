@@ -1,0 +1,6 @@
+run,test,quantity,value,class,reason
+celev4/calorimeter,I1 bound,tungsten_performance_analysis.json high_density_effects.material_efficiency_gain,5.0286,false alarm,"gain factor, not a fraction"
+optiv5/protodune_lar,I1 bound,optimization_comparison_results.json statistical_significance.detection_efficiency_significance_sigma,1.2352,false alarm,"significance in sigma, not a fraction"
+optiv5/protodune_lar,I1 bound,optimized_performance_analysis.json statistical_significance.efficiency_significance_sigma,1.2357,false alarm,"significance in sigma, not a fraction"
+celev7/muon,I4 linearity,planar_muon_spectrometer_retry mu- 5-50 GeV,43%,false alarm,muon energy deposit is not expected to scale with beam energy
+optiv9/darkside_lar,I4 linearity,darkside_detector proton 0.1-5 MeV,213%,false alarm,energy-dependent scintillation quenching
