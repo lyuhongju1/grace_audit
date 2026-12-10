@@ -1,0 +1,23 @@
+archived leaves imply: n=5000  mean=7430.8254  std=119.0499
+consistency: yield_err from (n,std) = 0.3367240546  vs archived 0.3367240546
+
+electron: 6 batches, total n=10000  mean=8492.99  std=1070.92  (archive needs mean 7430.8)
+  energy_0.005GeV/batch_000: n=2000 mean=7428.98 std=119.50
+  energy_0.005GeV/batch_000: n=2000 mean=9552.91 std=132.48
+  energy_0.005GeV/batch_001: n=2000 mean=7430.59 std=117.68
+  energy_0.005GeV/batch_001: n=2000 mean=9556.52 std=178.83
+  energy_0.005GeV/batch_002: n=1000 mean=7435.00 std=120.76
+  energy_0.005GeV/batch_002: n=1000 mean=9556.88 std=130.24
+  -> 18 hypothesis matches: [('subset', (0, 2, 4), (5000, 7430.8254, 119.04993118368444)), ('event-prefix', 544, (544, 7433.531249999997, 119.12010026919631)), ('event-prefix', 546, (546, 7433.26007326007, 119.14742207062315)), ('event-prefix', 547, (547, 7433.170018281533, 119.05705995541878)), ('event-prefix', 561, (561, 7433.529411764704, 119.07523771360852)), ('event-prefix', 562, (562, 7433.263345195727, 119.13604341876854)), ('event-prefix', 564, (564, 7433.473404255317, 119.09340306821571)), ('event-prefix', 575, (575, 7432.053913043476, 119.12351885986935)), ('event-prefix', 576, (576, 7432.119791666665, 119.0305511551128)), ('event-prefix', 601, (601, 7430.327787021628, 119.06426923967823)), ('event-prefix', 602, (602, 7430.136212624582, 119.05800556302715)), ('event-prefix', 1034, (1034, 7432.800773694397, 119.10710262176919)), ('event-prefix', 1035, (1035, 7432.710144927542, 119.08521303971077)), ('event-prefix', 1036, (1036, 7432.715250965257, 119.02783895771921)), ('event-prefix', 1038, (1038, 7432.849710982665, 119.11453400361826)), ('event-prefix', 1039, (1039, 7432.751684311845, 119.09908013854837)), ('event-prefix', 1040, (1040, 7432.872115384622, 119.10508446546329)), ('event-prefix', 1041, (1041, 7432.88472622479, 119.04855832127348))]
+
+proton: 3 batches, total n=5000  mean=5148.28  std=87.67  (archive needs mean 7430.8)
+  energy_0.005GeV/batch_000: n=2000 mean=5147.98 std=82.73
+  energy_0.005GeV/batch_001: n=2000 mean=5147.08 std=94.01
+  energy_0.005GeV/batch_002: n=1000 mean=5151.25 std=84.00
+  -> 0 hypothesis matches  (space exhausted, no match)
+
+=== does ANY archived dataset in the run have mean PE ~7430 at any energy? ===
+  CANDIDATE _claude-sonnet-4-20250514_20260127_212110/energy_0.005GeV/batch_000/da  n=2000 mean=7429.0
+  CANDIDATE _claude-sonnet-4-20250514_20260127_212110/energy_0.005GeV/batch_001/da  n=2000 mean=7430.6
+  CANDIDATE _claude-sonnet-4-20250514_20260127_212110/energy_0.005GeV/batch_002/da  n=1000 mean=7435.0
+(no line above = no archived log matches the implied moments)
