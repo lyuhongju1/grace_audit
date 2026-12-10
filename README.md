@@ -1,15 +1,14 @@
 # Calibrated artifact audit of the GRACE corpus
 
 ## Versions
-`grace_audit_adfa1a25/` is the first released pipeline version, kept unchanged.
+`grace_audit_adfa1a25/` is the first released pipeline version, kept unchanged. The manuscript it
+reproduces is in the tagged release `aisck-neurips-2026`.
 `grace_audit_ac797074/` (hash ac797074017d, run with `./reproduce_corrected.sh`) is the current
 version. It counts the Opticks hits logged at mid-event GPU flushes and reads sub-MeV beam energies
 from the gun macro. Its README section 0 lists the resulting changes.
 
 Everything needed to rebuild every number, table, and figure in the manuscripts built on this audit.
 
-    paper/                         manuscript source, figures and PDF for pipeline adfa1a25,
-                                   with an optional checklist
     grace_audit_adfa1a25/          the audit pipeline named by its source hash
       audit_pipeline/              five stages + injection harness + frozen outputs (*_full.txt, reexec_*.txt)
       audit_pipeline/frozen_v1/    outputs of the first pipeline version, for comparison only

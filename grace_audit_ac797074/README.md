@@ -102,7 +102,7 @@ The figure PDFs must sit beside the tex (copies included).
     cd audit_pipeline && cat common.py dataflow.py inject.py invariants.py mechsearch.py prefix_enum.py reexec.py run_audit.py | sha256sum
 should begin ac797074017d, matching the directory name. The original pipeline
 (grace_audit_adfa1a25, hash adfa1a251afd) stays in the repository unchanged and
-reproduces the numbers of the manuscript in `paper/`.
+reproduces the numbers of the manuscript in the tagged release aisck-neurips-2026.
 
 ## 8. Changes from the first bundle
 - Corpus root configurable (GRACE_CORPUS); import paths relative; the bundle
