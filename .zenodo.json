@@ -1,0 +1,12 @@
+{
+  "title": "Calibrated artifact audit of the GRACE corpus, pipeline ac797074",
+  "upload_type": "software",
+  "description": "Audit pipeline (source hash ac797074017d), fault-injection harness, frozen stage outputs and figure scripts that reproduce every number in the calibrated artifact audit of the public GRACE corpus (GRACE_whitepaper_data at commit 7d28c4d). The first released pipeline version, grace_audit_adfa1a25, is included unchanged.",
+  "creators": [
+    {
+      "name": "Ryoo, Hong Joo",
+      "affiliation": "Johns Hopkins University"
+    }
+  ],
+  "license": "MIT"
+}
